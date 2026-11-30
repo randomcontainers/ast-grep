@@ -6,17 +6,18 @@ homepage: https://ast-grep.github.io/
 # takes MIT wherever a crate offers it. codespan-reporting, similar,
 # sync_wrapper, tree-sitter-elixir and tree-sitter-hcl are Apache-2.0 only,
 # encoding_rs includes WHATWG data under BSD-3-Clause, libloading is ISC,
-# borrow-or-share is MIT-0 and option-ext is MPL-2.0. The tree-sitter crate
-# compiles three headers from ICU, under the license file that ships with
-# them: the Unicode license of ICU 58 and later (Unicode-DFS-2016), and the
-# ICU License for their IBM code from ICU 57 and earlier. The build stops when
-# a crate linked into ast-grep has a license that this label does not cover
-# (scripts/cargo-licenses.py reads the line). The Rust standard library and
-# the crates it uses are linked in too: MIT or a choice that includes it, with
-# compiler-builtins also under Apache-2.0 WITH LLVM-exception and the Unicode
-# data tables in core under Unicode-3.0. Crates used only while building, such
-# as Inflector (BSD-2-Clause), are not part of the binary and are left out.
-license: MIT AND Apache-2.0 AND BSD-3-Clause AND ISC AND MIT-0 AND MPL-2.0 AND Unicode-3.0 AND Unicode-DFS-2016 AND ICU AND Apache-2.0 WITH LLVM-exception
+# borrow-or-share is MIT-0, foldhash is Zlib and option-ext is MPL-2.0. The
+# tree-sitter crate compiles three headers from ICU, under the license file
+# that ships with them: the Unicode license of ICU 58 and later
+# (Unicode-DFS-2016), and the ICU License for their IBM code from ICU 57 and
+# earlier. The build stops when a crate linked into ast-grep has a license that
+# this label does not cover (scripts/cargo-licenses.py reads the line). The
+# Rust standard library and the crates it uses are linked in too: MIT or a
+# choice that includes it, with compiler-builtins also under Apache-2.0 WITH
+# LLVM-exception and the Unicode data tables in core under Unicode-3.0. Crates
+# used only while building, such as Inflector (BSD-2-Clause), are not part of
+# the binary and are left out.
+license: MIT AND Apache-2.0 AND BSD-3-Clause AND ISC AND MIT-0 AND Zlib AND MPL-2.0 AND Unicode-3.0 AND Unicode-DFS-2016 AND ICU AND Apache-2.0 WITH LLVM-exception
 upstream:
   source: github-release
   repository: ast-grep/ast-grep
